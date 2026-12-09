@@ -11,6 +11,9 @@
 [submodule "EBImage"]
 	path = EBImage
 	url = https://github.com/Huber-group-EMBL/EBImage
+[submodule "FeatSeekR"]
+	path = FeatSeekR
+	url = https://git.bioconductor.org/packages/FeatSeekR
 [submodule "HD2013SGI"]
 	path = HD2013SGI
 	url = https://github.com/Huber-group-EMBL/HD2013SGI
